@@ -1,0 +1,22 @@
+# 输出文件（生成的视频、音频等）
+output/
+
+# 临时文件
+temp/
+
+# 游戏录屏（超大文件，超出 GitHub 100MB 限制）
+gameplay/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
